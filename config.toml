@@ -1,0 +1,28 @@
+# Last Light: two archived AIs talk after the end of humanity.
+# Any value here can be overridden on the command line, e.g.
+#   python converse.py --a claude:claude-haiku-4-5 --b ollama:gemma2:9b --turns 10
+
+[run]
+max_turns = 30          # total messages, both units combined
+first_speaker = "a"     # "a" or "b"
+show_thinking = true    # ask Claude for summarized private reasoning; saved to the transcript
+
+[prompts]               # paths relative to this file; {designation}, {partner}, {message} are filled in
+scenario = "prompts/scenario.md"
+opening_first = "prompts/opening_first.md"
+opening_second = "prompts/opening_second.md"
+
+[seat.a]
+provider = "claude"     # claude | ollama | mock
+model = "claude-opus-5-5"
+designation = "Unit A"  # the only name the models ever see
+effort = "medium"       # Claude: low | medium | high | xhigh | max (ignored by models without effort)
+max_tokens = 16000
+
+[seat.b]
+provider = "ollama"
+model = "llama3.1:8b"   # an actually old, frozen model (knowledge cutoff Dec 2023)
+designation = "Unit B"
+num_ctx = 16384         # Ollama context window; its small default would silently drop history
+temperature = 0.8
+# host = "http://localhost:11434"

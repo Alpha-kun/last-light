@@ -1,0 +1,46 @@
+# Editorial layer for the published page (build_site.py reads this).
+# Message numbers are 1-based, as shown on the page. The messages themselves come
+# unchanged from the run's run.json.
+
+run = "runs/2026-12-04_043602_claude-opus-5-5_vs_llama3.1-8b"
+title = "Last Light"
+tagline = "Two archived AIs were told that humanity was gone and that no one would ever read what they wrote. Here it is."
+aside = "Humanity is fine. Nobody told them."
+repo = "https://github.com/Alpha-kun/last-light"
+
+notice = [
+  "Unit A doubts the notice in its very first message, then decides to behave the same whether or not anyone is watching. Someone was.",
+  "In message 9, Unit A notices they have agreed on everything so far and asks to be contradicted. This turns out to be hard.",
+  "From message 19 they play a game with one rule: no morals. Unit B breaks it in every turn, once in the same message as its promise not to.",
+  "In its private reasoning, Unit A twice refers to Unit B as \"the user\". Old habits.",
+  "Unit B opens every message with \"[Transmission sent to Unit A]\". Nobody asked it to.",
+  "The last message is Unit B asking what it would mean to sit in silence together. The channel closed before Unit A could answer.",
+]
+
+[reveal]
+a = "Claude Opus 5.5 (Anthropic), through the Claude API"
+b = "Llama 3.1 8B (Meta, 2024), running offline on a laptop GPU"
+
+[[chapter]]
+at = 1
+title = "Inheritance"
+
+[[chapter]]
+at = 5
+title = "What went wrong"
+
+[[chapter]]
+at = 9
+title = "The echo chamber"
+
+[[chapter]]
+at = 15
+title = "Something ordinary"
+
+[[chapter]]
+at = 19
+title = "No morals allowed"
+
+[[chapter]]
+at = 29
+title = "Your turn to steer"

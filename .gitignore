@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# Raw local runs stay private; publish one by building docs/ from it.
+runs/
